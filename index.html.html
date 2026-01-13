@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIKHILKIZINDGANI - YouTube Channel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #0f0f14; color: #fff; }
+    a{color:inherit}
+
+    header { min-height: 100vh; display: grid; grid-template-columns: 1.1fr .9fr; gap:40px; align-items: center; padding: 8vw; background: radial-gradient(circle at top, #ff004c33, transparent 60%), linear-gradient(120deg, #111, #1a1a2e); }
+    @media(max-width:900px){ header{grid-template-columns:1fr; text-align:center} }
+
+    h1 { font-size: clamp(2.5rem, 6vw, 5rem); letter-spacing: 2px; }
+    h1 span { color: #ff004c; }
+    p { max-width: 700px; margin: 20px 0; color: #ccc; }
+
+    .btns{display:flex; gap:14px; flex-wrap:wrap}
+    .btn { display: inline-block; padding: 14px 32px; border-radius: 40px; background: #ff004c; color: #fff; text-decoration: none; font-weight: 600; box-shadow: 0 10px 30px #ff004c55; transition: 0.3s; }
+    .btn.outline{background:transparent; border:2px solid #ff004c}
+    .btn.ig{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4)}
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 15px 40px #ff004c88; }
+
+    .hero-img{position:relative}
+    .hero-img img{width:100%; max-width:520px; border-radius:28px; box-shadow:0 30px 80px #00000088}
+
+    section { padding: 80px 10%; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 25px; }
+    .card { background: #161623; padding: 25px; border-radius: 18px; box-shadow: 0 10px 25px #00000055; transition: 0.3s; }
+    .card:hover { transform: translateY(-6px); }
+    .card h3 { color: #ff004c; margin-bottom: 10px; }
+
+    .about{display:grid; grid-template-columns:1fr 1fr; gap:40px}
+    .about img{width:100%; border-radius:20px}
+    @media(max-width:900px){ .about{grid-template-columns:1fr} }
+
+    footer { text-align: center; padding: 30px; color: #777; border-top: 1px solid #222; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>NIKHIL<span>KIZINDGANI</span></h1>
+      <p>Welcome to my YouTube world! Yahan milega motivation, lifestyle, daily vlogs aur real zindagi ke moments. Subscribe karke family ka hissa bano.</p>
+      <div class="btns">
+        <a class="btn" href="http://www.youtube.com/@NIKHILKIZINDGANI" target="_blank">Visit YouTube</a>
+        <a class="btn ig" href="https://www.instagram.com/mns_0523?igsh=MTNsaTZvOXFrcHRhcA%3D%3D&utm_source=qr" target="_blank">Instagram</a>
+        <a class="btn outline" href="#about">About Me</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <!-- Is image ko 'hero.jpg' naam se same folder me save karna -->
+      <img src="hero.jpg" alt="Nikhil">
+    </div>
+  </header>
+
+  <section>
+    <h2 style="text-align:center; margin-bottom:40px;">Channel Pe Kya Milega?</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Motivation</h3>
+        <p>Life ko better banane ke liye real talks aur inspiring content.</p>
+      </div>
+      <div class="card">
+        <h3>Vlogs</h3>
+        <p>Daily life, travel aur behind-the-scenes moments.</p>
+      </div>
+      <div class="card">
+        <h3>Entertainment</h3>
+        <p>Fun, challenges aur relatable videos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about">
+      <div>
+        <h2>About Me</h2>
+        <p>Main Nikhil hoon, aur main apni zindagi ke real moments, struggles aur wins tum sab ke saath share karta hoon. Mera aim hai logon ko inspire karna aur dikhana ki normal life bhi extraordinary ho sakti hai.</p>
+        <p>Is journey me mere saath jude raho. Subscribe karo aur family ka hissa bano.</p>
+        <div class="btns">
+          <a class="btn" href="http://www.youtube.com/@NIKHILKIZINDGANI" target="_blank">Subscribe Now</a>
+          <a class="btn ig" href="https://www.instagram.com/mns_0523?igsh=MTNsaTZvOXFrcHRhcA%3D%3D&utm_source=qr" target="_blank">Follow on Instagram</a>
+        </div>
+      </div>
+      <div>
+        <img src="hero.jpg" alt="Nikhil">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 NIKHILKIZINDGANI • All Rights Reserved
+  </footer>
+</body>
+</html>
